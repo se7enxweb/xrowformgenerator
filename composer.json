@@ -1,6 +1,6 @@
 {
-    "name": "xrow/xrowformgenerator-ls",
-    "description": "Form generator for eZ Publish. Will allow editors to create custom forms.",
+    "name": "se7enxweb/xrowformgenerator",
+    "description": "A form generator that lets Exponential editors create custom forms.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
